@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IBM HR Attrition Chatbot</title>
+<style>
+    body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg, #e0e0e0, #f8f8f8); /* ağ-boz gradient */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        color: #333;
+        transition: background 0.5s;
+    }
+
+    .chat-container {
+        background-color: rgba(255, 255, 255, 0.95);
+        padding: 30px 40px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        width: 90%;
+        max-width: 500px;
+        text-align: center;
+        transition: transform 0.3s;
+    }
+
+    .chat-container:hover {
+        transform: scale(1.02);
+    }
+
+    h1 {
+        margin-bottom: 25px;
+        font-size: 26px;
+        color: #222;
+    }
+
+    input[type="text"] {
+        width: 80%;
+        padding: 12px;
+        border-radius: 8px;
+        border: 2px solid #ccc;
+        margin-bottom: 15px;
+        font-size: 16px;
+        transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input[type="text"]:focus {
+        border-color: #888;
+        box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        outline: none;
+    }
+
+    button {
+        padding: 12px 25px;
+        font-size: 16px;
+        border: none;
+        border-radius: 8px;
+        background-color: #4e4e4e;
+        color: #fff;
+        cursor: pointer;
+        transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+        background-color: #6e6e6e;
+        transform: translateY(-2px);
+    }
+
+    #answer {
+        margin-top: 20px;
+        font-size: 18px;
+        background-color: #C1E1C1; 
+        padding: 15px;
+        border-radius: 10px;
+        min-height: 50px;
+        opacity: 0;
+        transition: opacity 0.5s;
+    }
+
+    #answer.show {
+        opacity: 1;
+    }
+</style>
+</head>
+<body>
+<div class="chat-container">
+    <h1>IBM HR Attrition Chatbot</h1>
+
+    <input type="text" id="question" placeholder="Ask a question about IBM HR">
+    <br>
+    <button onclick="askQuestion()">Ask</button>
+
+    <div id="answer"></div>
+</div>
+
+<script>
+async function askQuestion() {
+    const question = document.getElementById("question").value;
+    const answerDiv = document.getElementById("answer");
+
+    if (!question) {
+        alert("Please type a question!");
+        return;
+    }
+
+    answerDiv.classList.remove("show");
+    answerDiv.innerText = "Thinking...";
+
+    try {
+        const response = await fetch("http://127.0.0.1:8000/ask", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ question: question })
+        });
+
+        const data = await response.json();
+        answerDiv.innerText = data.answer;
+        setTimeout(() => answerDiv.classList.add("show"), 50); // fade-in effekt
+    } catch (error) {
+        console.error("Error:", error);
+        answerDiv.innerText = "Something went wrong!";
+        answerDiv.classList.add("show");
+    }
+}
+</script>
+</body>
+</html>

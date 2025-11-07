@@ -1,0 +1,402 @@
+,EmployeeNumber,Attrition,Department,JobRole,MonthlyIncome,Age,Gender
+0,997,No,Research & Development,Research Director,17399,50.0,Male
+1,178,No,Research & Development,Manufacturing Director,4941,36.0,Male
+2,1780,Yes,Sales,Sales Representative,2679,21.0,Male
+3,644,No,Human Resources,Manager,18200,50.0,Male
+4,1118,No,Research & Development,Healthcare Representative,10445,52.0,Male
+5,582,Yes,Research & Development,Manager,13610,33.0,Male
+6,1827,No,Research & Development,Manufacturing Director,10333,47.0,Female
+7,872,No,Research & Development,Manufacturing Director,4775,22.0,Male
+8,828,Yes,Research & Development,Research Scientist,4382,,Male
+9,1681,No,Sales,Sales Executive,5368,33.0,Female
+10,215,No,Sales,Sales Executive,10855,40.0,Male
+11,1371,No,Sales,Sales Executive,5071,27.0,Male
+12,2012,No,Research & Development,Laboratory Technician,2406,40.0,Male
+13,1096,No,Research & Development,Manufacturing Director,10976,55.0,Male
+14,1108,Yes,Research & Development,Research Scientist,2313,33.0,Male
+15,970,Yes,Sales,Sales Executive,10609,37.0,Male
+16,1779,No,Sales,Sales Executive,6029,34.0,Female
+17,1280,No,Sales,Manager,18789,46.0,Female
+18,1582,No,Sales,Sales Executive,9924,38.0,Male
+19,1311,No,Research & Development,Laboratory Technician,4627,30.0,Female
+20,847,No,Human Resources,Human Resources,3737,34.0,Male
+21,1658,No,Research & Development,Research Scientist,5433,34.0,Female
+22,2036,No,Sales,Sales Executive,5406,36.0,Male
+23,2040,No,Human Resources,Human Resources,8837,,Female
+24,586,No,Research & Development,Healthcare Representative,7632,,Male
+25,1740,No,Sales,Manager,19833,40.0,Male
+26,128,No,Sales,Sales Executive,4999,24.0,Female
+27,981,No,Sales,Manager,14852,53.0,Male
+28,1671,No,Research & Development,Research Scientist,5470,32.0,Male
+29,1504,Yes,Research & Development,Laboratory Technician,2561,,Male
+30,1501,No,Research & Development,Healthcare Representative,4035,55.0,Male
+31,548,No,Research & Development,Manufacturing Director,6091,30.0,Female
+32,848,Yes,Research & Development,Research Scientist,2366,,Female
+33,811,Yes,Research & Development,Laboratory Technician,1601,23.0,Male
+34,211,No,Research & Development,Manufacturing Director,6132,51.0,Male
+35,827,No,Research & Development,Manufacturing Director,6062,42.0,Female
+36,856,No,Research & Development,Research Scientist,2559,,Female
+37,600,No,Sales,Sales Executive,4717,,Male
+38,701,Yes,Research & Development,Research Scientist,1009,20.0,Male
+39,1387,No,Sales,Sales Executive,4724,,Male
+40,1202,No,Research & Development,Research Scientist,2168,29.0,Female
+41,520,No,Research & Development,Research Director,14336,43.0,Male
+42,1180,No,Research & Development,Research Scientist,4422,40.0,Female
+43,1192,No,Research & Development,Laboratory Technician,3131,29.0,Female
+44,1863,No,Sales,Sales Executive,13225,46.0,Female
+45,1792,Yes,Research & Development,Research Scientist,2342,44.0,Male
+46,1443,No,Research & Development,Research Director,17169,47.0,Female
+47,772,No,Research & Development,Laboratory Technician,5309,32.0,Male
+48,662,No,Research & Development,Research Scientist,2619,38.0,Female
+49,1352,No,Human Resources,Manager,14026,51.0,Male
+50,422,No,Research & Development,Healthcare Representative,5660,58.0,Male
+51,620,No,Sales,Sales Executive,4859,,Female
+52,1465,No,Research & Development,Manufacturing Director,9380,45.0,Male
+53,762,No,Research & Development,Healthcare Representative,11103,56.0,Male
+54,1062,No,Research & Development,Healthcare Representative,4107,37.0,Female
+55,1700,No,Sales,Sales Executive,9525,37.0,Male
+56,985,No,Sales,Sales Executive,7880,39.0,Male
+57,1182,No,Research & Development,Manufacturing Director,10274,,Male
+58,1070,No,Sales,Sales Executive,10686,54.0,Female
+59,1046,No,Research & Development,Laboratory Technician,4025,32.0,Female
+60,473,No,Sales,Manager,12504,48.0,Female
+61,998,No,Research & Development,Healthcare Representative,5488,33.0,Female
+62,163,Yes,Sales,Sales Executive,6172,31.0,Male
+63,244,No,Sales,Sales Executive,10453,46.0,Female
+64,393,No,Research & Development,Healthcare Representative,5745,38.0,Male
+65,1995,No,Sales,Sales Executive,4440,38.0,Male
+66,1706,No,Sales,Sales Executive,7847,43.0,Male
+67,403,No,Research & Development,Research Scientist,2326,37.0,Male
+68,445,Yes,Sales,Sales Executive,5238,39.0,Female
+69,869,No,Human Resources,Human Resources,4936,,Male
+70,2049,No,Research & Development,Healthcare Representative,5689,,Male
+71,117,No,Research & Development,Healthcare Representative,4152,30.0,Male
+72,1307,No,Research & Development,Manager,17123,39.0,Female
+73,1866,No,Research & Development,Manager,19392,43.0,Female
+74,764,No,Research & Development,Healthcare Representative,6811,27.0,Female
+75,936,No,Sales,Sales Executive,6244,42.0,Female
+76,1916,No,Research & Development,Laboratory Technician,3978,31.0,Female
+77,932,Yes,Research & Development,Laboratory Technician,2404,39.0,Male
+78,1264,No,Research & Development,Research Director,16124,29.0,Female
+79,396,No,Research & Development,Research Director,18665,49.0,Female
+80,1961,No,Sales,Sales Representative,2858,38.0,Male
+81,2008,No,Research & Development,Research Scientist,5098,,Male
+82,468,No,Research & Development,Research Director,15992,42.0,Female
+83,1537,Yes,Research & Development,Research Scientist,4084,31.0,Female
+84,1951,No,Sales,Sales Executive,8628,34.0,Male
+85,924,No,Research & Development,Healthcare Representative,6586,36.0,Male
+86,800,No,Sales,Sales Executive,4342,27.0,Male
+87,615,No,Sales,Sales Executive,10932,40.0,Male
+88,1535,No,Sales,Sales Executive,7083,34.0,Male
+89,451,No,Research & Development,Healthcare Representative,9985,43.0,Female
+90,1453,No,Sales,Sales Executive,10793,31.0,Male
+91,1999,No,Research & Development,Research Scientist,2782,41.0,Male
+92,1956,No,Research & Development,Research Scientist,5003,31.0,Male
+93,1922,No,Research & Development,Healthcare Representative,5399,45.0,Male
+94,446,No,Sales,Sales Executive,4682,33.0,Male
+95,434,No,Research & Development,Research Scientist,2478,27.0,Female
+96,2061,No,Research & Development,Laboratory Technician,2571,36.0,Male
+97,1698,No,Research & Development,Laboratory Technician,2028,33.0,Male
+98,16,No,Research & Development,Research Scientist,2911,31.0,Male
+99,235,Yes,Sales,Sales Representative,2325,19.0,Female
+100,359,No,Research & Development,Laboratory Technician,2794,32.0,Male
+101,1133,No,Research & Development,Manufacturing Director,7779,36.0,Male
+102,1794,No,Human Resources,Human Resources,4071,37.0,Male
+103,1056,No,Sales,Sales Representative,1052,,Male
+104,183,No,Sales,Sales Executive,8639,,Male
+105,816,Yes,Research & Development,Laboratory Technician,2319,29.0,Female
+106,1120,No,Research & Development,Research Scientist,2514,29.0,Female
+107,1035,No,Research & Development,Research Director,19973,41.0,Female
+108,184,No,Human Resources,Human Resources,6347,30.0,Male
+109,1800,No,Research & Development,Research Director,13464,39.0,Male
+110,1783,Yes,Research & Development,Laboratory Technician,2398,22.0,Female
+111,308,No,Research & Development,Manufacturing Director,4345,31.0,Male
+112,1045,No,Sales,Manager,17650,45.0,Female
+113,547,No,Research & Development,Research Scientist,4556,42.0,Female
+114,442,No,Research & Development,Manufacturing Director,8943,31.0,Female
+115,408,No,Research & Development,Manufacturing Director,5482,51.0,Male
+116,1184,No,Research & Development,Healthcare Representative,5343,34.0,Male
+117,992,No,Sales,Manager,17444,33.0,Male
+118,1962,No,Sales,Sales Executive,5204,,Female
+119,1986,No,Sales,Sales Executive,5677,40.0,Female
+120,1268,No,Sales,Sales Executive,8380,33.0,Male
+121,1163,No,Sales,Sales Executive,5714,34.0,Female
+122,683,No,Research & Development,Research Scientist,2691,34.0,Male
+123,1015,No,Research & Development,Research Director,11416,30.0,Female
+124,5,No,Research & Development,Research Scientist,2909,33.0,Female
+125,1002,No,Research & Development,Laboratory Technician,3633,45.0,Male
+126,626,No,Sales,Sales Executive,8834,37.0,Male
+127,438,No,Sales,Sales Executive,7547,31.0,Male
+128,8,No,Research & Development,Laboratory Technician,3068,32.0,Male
+129,1301,No,Research & Development,Research Scientist,2080,,Male
+130,1407,No,Research & Development,Research Scientist,3904,,Male
+131,1004,Yes,Research & Development,Research Scientist,2132,30.0,Female
+132,52,No,Sales,Sales Executive,5376,33.0,Female
+133,743,No,Research & Development,Manufacturing Director,7861,38.0,Female
+134,334,No,Research & Development,Research Scientist,3072,41.0,Male
+135,179,Yes,Research & Development,Manufacturing Director,10650,51.0,Male
+136,837,No,Research & Development,Healthcare Representative,6288,38.0,Male
+137,1864,No,Sales,Sales Representative,3540,27.0,Female
+138,901,No,Research & Development,Research Director,14275,53.0,Female
+139,1479,No,Sales,Sales Executive,5301,30.0,Male
+140,1876,Yes,Sales,Sales Representative,1081,30.0,Male
+141,806,No,Research & Development,Laboratory Technician,3833,30.0,Male
+142,1423,No,Research & Development,Research Director,19701,58.0,Female
+143,1047,No,Sales,Sales Executive,9725,34.0,Male
+144,1918,No,Research & Development,Laboratory Technician,2544,,Male
+145,500,No,Sales,Sales Executive,4936,51.0,Female
+146,429,No,Research & Development,Manager,17068,39.0,Male
+147,592,No,Sales,Sales Executive,9980,36.0,Male
+148,436,No,Sales,Sales Executive,5228,32.0,Female
+149,1071,No,Research & Development,Research Scientist,2942,56.0,Female
+150,1483,No,Research & Development,Research Scientist,4900,57.0,Male
+151,568,No,Sales,Manager,14118,57.0,Male
+152,763,No,Research & Development,Research Scientist,2342,40.0,Female
+153,2023,Yes,Sales,Sales Representative,1790,23.0,Male
+154,1689,No,Research & Development,Healthcare Representative,7005,53.0,Male
+155,1675,No,Research & Development,Laboratory Technician,2440,38.0,Female
+156,829,No,Human Resources,Human Resources,2143,36.0,Male
+157,312,No,Sales,Sales Executive,7918,29.0,Female
+158,2015,No,Research & Development,Research Director,13206,38.0,Female
+159,1993,No,Research & Development,Healthcare Representative,8633,47.0,Male
+160,1309,Yes,Research & Development,Laboratory Technician,4883,32.0,Male
+161,1621,No,Research & Development,Research Scientist,5208,,Male
+162,85,No,Research & Development,Manufacturing Director,6499,36.0,Male
+163,1420,Yes,Research & Development,Laboratory Technician,4284,49.0,Male
+164,804,No,Research & Development,Research Scientist,4381,34.0,Female
+165,1322,No,Research & Development,Manufacturing Director,4534,39.0,Male
+166,292,No,Research & Development,Manufacturing Director,8474,30.0,Male
+167,1391,No,Sales,Sales Executive,10596,51.0,Male
+168,1291,No,Research & Development,Research Scientist,3506,,Male
+169,732,No,Sales,Sales Executive,5405,60.0,Male
+170,2044,Yes,Sales,Sales Executive,6728,50.0,Male
+171,1546,No,Research & Development,Research Scientist,2132,45.0,Male
+172,112,No,Research & Development,Manufacturing Director,7260,56.0,Male
+173,1857,No,Research & Development,Manufacturing Director,8578,46.0,Male
+174,1768,No,Research & Development,Laboratory Technician,2766,42.0,Male
+175,1697,No,Research & Development,Healthcare Representative,10883,60.0,Male
+176,879,No,Sales,Sales Executive,4194,,Male
+177,1858,No,Human Resources,Human Resources,2706,,Male
+178,1572,Yes,Research & Development,Manufacturing Director,10169,53.0,Female
+179,1936,No,Research & Development,Manufacturing Director,5151,39.0,Male
+180,1867,No,Research & Development,Research Director,19665,48.0,Male
+181,378,No,Sales,Sales Executive,6502,37.0,Male
+182,1392,No,Research & Development,Research Scientist,5467,41.0,Female
+183,484,No,Sales,Sales Representative,2610,21.0,Male
+184,859,No,Sales,Sales Executive,4403,32.0,Male
+185,4,Yes,Research & Development,Laboratory Technician,2090,37.0,Male
+186,10,No,Research & Development,Laboratory Technician,2670,59.0,Female
+187,425,No,Research & Development,Laboratory Technician,5210,45.0,Male
+188,881,Yes,Research & Development,Research Scientist,2022,,Female
+189,1257,No,Research & Development,Research Scientist,3692,36.0,Male
+190,2037,No,Sales,Sales Executive,8938,41.0,Male
+191,298,No,Sales,Manager,13591,41.0,Female
+192,1292,No,Research & Development,Research Scientist,2372,42.0,Female
+193,35,No,Sales,Sales Executive,6825,42.0,Male
+194,1495,No,Sales,Sales Representative,2033,24.0,Female
+195,1157,Yes,Sales,Sales Executive,8224,33.0,Female
+196,902,No,Research & Development,Healthcare Representative,5562,43.0,Female
+197,885,No,Sales,Sales Executive,4256,,Male
+198,1006,No,Research & Development,Research Scientist,2684,38.0,Male
+199,1515,No,Research & Development,Healthcare Representative,6388,33.0,Male
+200,862,No,Sales,Sales Executive,10934,53.0,Female
+201,1126,No,Research & Development,Manufacturing Director,10820,43.0,Female
+202,351,No,Research & Development,Laboratory Technician,2593,42.0,Female
+203,32,No,Research & Development,Manager,19094,53.0,Female
+204,454,Yes,Research & Development,Laboratory Technician,2119,29.0,Male
+205,793,No,Research & Development,Healthcare Representative,4335,29.0,Female
+206,61,No,Research & Development,Research Scientist,3022,37.0,Male
+207,141,No,Research & Development,Research Director,18172,50.0,Female
+208,469,No,Sales,Sales Executive,4649,29.0,Male
+209,73,No,Research & Development,Research Director,13458,33.0,Female
+210,1074,No,Research & Development,Manager,16756,55.0,Male
+211,296,No,Research & Development,Research Director,12490,51.0,Male
+212,159,No,Research & Development,Research Scientist,2613,30.0,Male
+213,1256,No,Research & Development,Manager,18711,49.0,Male
+214,987,No,Research & Development,Manufacturing Director,5067,47.0,Male
+215,95,No,Research & Development,Research Scientist,2501,31.0,Male
+216,1856,No,Research & Development,Laboratory Technician,2105,47.0,Female
+217,1308,No,Research & Development,Research Scientist,2372,58.0,Male
+218,58,Yes,Research & Development,Research Director,19545,41.0,Female
+219,2054,No,Research & Development,Research Scientist,3785,29.0,Female
+220,716,No,Research & Development,Laboratory Technician,3221,50.0,Male
+221,2010,No,Research & Development,Laboratory Technician,2837,32.0,Female
+222,1608,No,Research & Development,Research Director,19049,44.0,Female
+223,1152,No,Human Resources,Human Resources,2844,38.0,Male
+224,1053,Yes,Research & Development,Research Scientist,2042,,Male
+225,729,No,Sales,Sales Executive,10475,40.0,Male
+226,834,No,Research & Development,Research Scientist,2274,45.0,Female
+227,624,No,Research & Development,Healthcare Representative,10527,46.0,Female
+228,1082,Yes,Research & Development,Healthcare Representative,8722,,Male
+229,1755,No,Research & Development,Research Scientist,2932,34.0,Male
+230,1034,No,Research & Development,Healthcare Representative,6385,55.0,Male
+231,1269,No,Research & Development,Research Scientist,2994,19.0,Female
+232,78,No,Research & Development,Manufacturing Director,6162,32.0,Male
+233,1449,No,Research & Development,Laboratory Technician,3975,40.0,Male
+234,121,No,Sales,Sales Executive,5209,30.0,Female
+235,926,Yes,Research & Development,Manufacturing Director,4171,22.0,Female
+236,945,No,Research & Development,Research Scientist,2259,48.0,Male
+237,264,No,Research & Development,Manager,16792,45.0,Male
+238,386,No,Research & Development,Research Director,17584,53.0,Male
+239,481,No,Sales,Sales Executive,9699,36.0,Male
+240,710,No,Research & Development,Research Scientist,2720,29.0,Male
+241,1080,No,Research & Development,Research Scientist,4615,46.0,Female
+242,1025,No,Research & Development,Manufacturing Director,5003,41.0,Female
+243,248,Yes,Sales,Sales Representative,3140,41.0,Female
+244,1401,No,Research & Development,Manufacturing Director,13247,52.0,Female
+245,145,No,Research & Development,Healthcare Representative,7484,51.0,Female
+246,55,Yes,Research & Development,Laboratory Technician,2293,,Male
+247,1556,No,Sales,Sales Representative,2644,36.0,Male
+248,282,Yes,Research & Development,Healthcare Representative,6673,38.0,Male
+249,1613,No,Sales,Sales Executive,5332,31.0,Male
+250,68,No,Sales,Sales Executive,5454,44.0,Female
+251,747,No,Sales,Sales Executive,5304,30.0,Male
+252,1331,Yes,Sales,Sales Representative,2302,31.0,Female
+253,1405,Yes,Research & Development,Research Scientist,2394,27.0,Female
+254,1136,No,Research & Development,Research Scientist,3201,,Male
+255,1009,No,Research & Development,Manufacturing Director,4377,24.0,Female
+256,249,No,Research & Development,Laboratory Technician,3690,50.0,Male
+257,182,No,Sales,Sales Executive,5902,39.0,Female
+258,1298,No,Research & Development,Manufacturing Director,4695,30.0,Female
+259,104,No,Research & Development,Laboratory Technician,5126,30.0,Male
+260,1669,No,Sales,Sales Executive,4187,29.0,Male
+261,140,No,Human Resources,Manager,18844,59.0,Female
+262,742,No,Research & Development,Research Director,11713,36.0,Female
+263,994,Yes,Research & Development,Research Scientist,2404,29.0,Female
+264,648,Yes,Sales,Sales Representative,2033,30.0,Male
+265,226,No,Research & Development,Manager,19926,50.0,Female
+266,340,No,Research & Development,Research Scientist,3920,37.0,Female
+267,421,No,Research & Development,Research Director,12061,38.0,Female
+268,599,No,Sales,Sales Executive,6230,41.0,Male
+269,1762,No,Research & Development,Research Scientist,2109,29.0,Female
+270,452,No,Research & Development,Research Scientist,3697,45.0,Male
+271,129,No,Sales,Sales Executive,4221,,Male
+272,1954,No,Research & Development,Healthcare Representative,5373,29.0,Male
+273,1109,No,Research & Development,Manager,17665,42.0,Male
+274,1263,No,Research & Development,Research Director,18265,48.0,Male
+275,137,Yes,Research & Development,Laboratory Technician,2926,20.0,Female
+276,581,No,Research & Development,Manufacturing Director,10648,31.0,Male
+277,1722,No,Human Resources,Human Resources,6430,41.0,Male
+278,1844,Yes,Human Resources,Human Resources,2335,29.0,Male
+279,1171,No,Sales,Sales Executive,5155,42.0,Male
+280,2045,No,Sales,Sales Executive,6652,36.0,Female
+281,412,No,Research & Development,Healthcare Representative,5661,,Male
+282,1734,Yes,Sales,Sales Executive,6735,32.0,Male
+283,1682,No,Research & Development,Healthcare Representative,5347,36.0,Male
+284,517,No,Research & Development,Laboratory Technician,2576,42.0,Female
+285,327,No,Sales,Manager,16064,43.0,Female
+286,1710,No,Sales,Sales Representative,4502,36.0,Female
+287,369,No,Research & Development,Healthcare Representative,4000,,Male
+288,419,No,Research & Development,Laboratory Technician,5674,36.0,Female
+289,154,No,Sales,Sales Executive,9738,36.0,Female
+290,1668,No,Research & Development,Research Scientist,4735,38.0,Male
+291,939,No,Research & Development,Research Scientist,2799,33.0,Male
+292,341,No,Research & Development,Manufacturing Director,6434,45.0,Male
+293,1898,No,Sales,Sales Executive,6500,27.0,Female
+294,1489,Yes,Sales,Sales Executive,4599,34.0,Female
+295,94,No,Research & Development,Research Scientist,2703,29.0,Male
+296,125,No,Sales,Sales Executive,5010,32.0,Male
+297,1124,No,Sales,Manager,17465,46.0,Male
+298,42,Yes,Sales,Sales Representative,2086,39.0,Male
+299,1523,No,Research & Development,Research Director,16328,44.0,Male
+300,601,No,Research & Development,Manufacturing Director,13237,40.0,Female
+301,597,No,Sales,Manager,16835,55.0,Female
+302,999,No,Research & Development,Research Director,19419,41.0,Male
+303,1188,Yes,Sales,Sales Executive,5346,43.0,Female
+304,1583,No,Sales,Sales Executive,4198,38.0,Female
+305,1752,Yes,Sales,Sales Representative,2760,29.0,Female
+306,1417,No,Research & Development,Laboratory Technician,3578,,Male
+307,101,No,Research & Development,Research Director,13245,45.0,Male
+308,110,No,Research & Development,Manufacturing Director,4325,34.0,Male
+309,1382,No,Research & Development,Research Scientist,2610,38.0,Male
+310,106,No,Sales,Sales Executive,10239,55.0,Male
+311,614,Yes,Sales,Sales Representative,1878,18.0,Male
+312,1628,No,Research & Development,Manufacturing Director,10435,40.0,Female
+313,942,No,Research & Development,Healthcare Representative,4014,,Female
+314,1315,No,Research & Development,Laboratory Technician,6674,,Female
+315,1680,No,Sales,Sales Representative,2728,20.0,Male
+316,584,Yes,Research & Development,Laboratory Technician,3408,33.0,Male
+317,895,No,Research & Development,Research Scientist,2356,31.0,Male
+318,1092,No,Research & Development,Healthcare Representative,10322,40.0,Male
+319,1215,No,Research & Development,Manager,17856,50.0,Female
+320,1648,No,Research & Development,Research Scientist,2580,27.0,Male
+321,536,No,Research & Development,Laboratory Technician,4558,,Male
+322,1790,No,Research & Development,Healthcare Representative,8321,36.0,Male
+323,1472,No,Research & Development,Research Director,16598,53.0,Male
+324,1803,No,Research & Development,Healthcare Representative,5538,42.0,Male
+325,139,No,Research & Development,Healthcare Representative,5163,37.0,Male
+326,843,No,Research & Development,Research Director,17159,43.0,Male
+327,1270,No,Research & Development,Research Scientist,1223,23.0,Male
+328,1409,No,Research & Development,Laboratory Technician,2950,52.0,Female
+329,1249,No,Research & Development,Research Scientist,3760,29.0,Female
+330,80,No,Research & Development,Research Director,18740,50.0,Female
+331,387,No,Sales,Sales Executive,4907,42.0,Male
+332,2068,No,Research & Development,Laboratory Technician,4404,34.0,Male
+333,330,No,Sales,Sales Representative,3931,32.0,Female
+334,307,No,Sales,Sales Executive,10609,38.0,Male
+335,197,No,Research & Development,Research Scientist,3204,30.0,Female
+336,1935,No,Sales,Sales Executive,5380,56.0,Female
+337,497,No,Research & Development,Laboratory Technician,3816,27.0,Male
+338,155,No,Research & Development,Laboratory Technician,2835,36.0,Female
+339,1802,No,Research & Development,Laboratory Technician,3377,40.0,Female
+340,342,Yes,Research & Development,Manufacturing Director,10048,37.0,Male
+341,1994,No,Research & Development,Laboratory Technician,2008,33.0,Male
+342,13,No,Research & Development,Healthcare Representative,5237,36.0,Male
+343,602,No,Research & Development,Laboratory Technician,3755,39.0,Female
+344,990,No,Sales,Sales Executive,5079,36.0,Male
+345,350,No,Research & Development,Manufacturing Director,4898,,Female
+346,823,No,Research & Development,Manufacturing Director,5228,36.0,Female
+347,518,No,Research & Development,Manufacturing Director,4197,37.0,Male
+348,1282,No,Sales,Manager,19847,51.0,Male
+349,1655,No,Research & Development,Research Director,16413,49.0,Female
+350,771,No,Research & Development,Healthcare Representative,5093,,Female
+351,1767,Yes,Research & Development,Research Scientist,2437,43.0,Male
+352,1114,No,Sales,Sales Executive,4302,33.0,Female
+353,618,No,Sales,Sales Executive,4306,,Male
+354,1007,No,Research & Development,Manufacturing Director,10845,46.0,Male
+355,1907,Yes,Research & Development,Laboratory Technician,2587,56.0,Male
+356,195,No,Sales,Sales Executive,4668,32.0,Male
+357,680,No,Research & Development,Research Scientist,2083,30.0,Female
+358,1562,Yes,Sales,Sales Executive,9714,30.0,Male
+359,1027,No,Research & Development,Manufacturing Director,4227,27.0,Female
+360,1911,No,Research & Development,Research Director,13348,42.0,Male
+361,1016,Yes,Research & Development,Research Scientist,2600,20.0,Female
+362,738,No,Sales,Sales Representative,3875,50.0,Male
+363,243,Yes,Research & Development,Laboratory Technician,1102,19.0,Male
+364,1996,No,Sales,Sales Representative,3067,31.0,Male
+365,974,No,Sales,Sales Representative,2157,29.0,Female
+366,1860,No,Research & Development,Laboratory Technician,3968,42.0,Male
+367,1880,No,Sales,Sales Executive,5673,36.0,Female
+368,1167,Yes,Sales,Sales Executive,13758,42.0,Male
+369,1204,No,Sales,Manager,17048,46.0,Female
+370,2056,No,Sales,Sales Executive,12031,39.0,Female
+371,11,No,Research & Development,Laboratory Technician,2693,30.0,Male
+372,1435,No,Research & Development,Laboratory Technician,5810,36.0,Male
+373,927,Yes,Research & Development,Laboratory Technician,2778,41.0,Female
+374,1605,No,Research & Development,Research Scientist,2814,22.0,Female
+375,478,Yes,Sales,Sales Representative,2174,21.0,Female
+376,1085,No,Research & Development,Research Scientist,3376,41.0,Female
+377,1564,No,Research & Development,Laboratory Technician,2450,,Male
+378,447,No,Research & Development,Research Director,18300,47.0,Male
+379,1460,No,Research & Development,Healthcare Representative,10851,45.0,Male
+380,1590,No,Research & Development,Healthcare Representative,8853,29.0,Male
+381,2060,No,Sales,Sales Representative,2966,,Female
+382,353,No,Research & Development,Research Scientist,2723,51.0,Male
+383,1932,No,Research & Development,Research Scientist,5747,34.0,Male
+384,496,No,Research & Development,Healthcare Representative,6540,,Male
+385,1534,Yes,Research & Development,Laboratory Technician,2018,40.0,Male
+386,1242,No,Research & Development,Research Director,13191,42.0,Female
+387,193,No,Research & Development,Research Scientist,4317,38.0,Female
+388,720,Yes,Sales,Sales Executive,4577,24.0,Female
+389,1588,No,Sales,Sales Executive,8237,39.0,Male
+390,1361,No,Research & Development,Laboratory Technician,2387,40.0,Male
+391,1553,No,Research & Development,Healthcare Representative,7441,45.0,Male
+392,2051,No,Research & Development,Research Scientist,2001,40.0,Female
+393,590,Yes,Human Resources,Human Resources,9950,34.0,Female
+394,727,No,Research & Development,Research Director,11159,32.0,Female
+395,1656,No,Research & Development,Research Director,13269,50.0,Female
+396,311,No,Sales,Sales Representative,2793,37.0,Male
+397,1421,Yes,Research & Development,Healthcare Representative,7553,29.0,Female
+398,314,No,Sales,Sales Executive,8789,,Female
+399,1833,No,Sales,Sales Executive,9637,31.0,Female
+400,1782,No,Research & Development,Laboratory Technician,3702,38.0,Female
